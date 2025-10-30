@@ -1,0 +1,50 @@
+# GRUB2 gfxmenu pop theme, based and inspired by Vimix and Dracula grub themes
+# Designed for any resolution
+
+# Global Property
+desktop-image: "background.png"
+desktop-color: "#FFFFFF"
+title-text: ""
+terminal-font: "Unifont Regular 20"
+terminal-left: "0"
+terminal-top: "0"
+terminal-width: "100%"
+terminal-height: "100%"
+terminal-border: "0"
+
+# Show the boot menu
++ boot_menu {
+  left = 20%
+  top = 25%
+  width = 60%
+  height = 48%
+  item_font = "Warriot Tech Regular 18"
+  item_color = "#FFFFFF"
+  selected_item_color = "#FF0000"
+  icon_width = 46
+  icon_height = 36
+  item_icon_space = 20
+  item_height = 36
+  item_padding = 30
+  item_spacing = 10
+  selected_item_pixmap_style = "select_*.png"
+  menu_pixmap_style = "boot_menu_*.png"
+  scrollbar = true
+  scrollbar_width = 25
+  scrollbar_thumb = "scrollbar_*.png"
+}
+
+# Show a countdown message using the label component
++ progress_bar {
+  top = 90%
+  left = 0%
+  width = 100%
+  height = 10%
+  align = "center"
+  id = "__timeout__"
+  text = "Booting in %d seconds"
+  text_color = "#FFFFFF"
+  fg_color = "#F30000"
+  bg_color = "#000000"
+  border_color = "#000000"  
+}
